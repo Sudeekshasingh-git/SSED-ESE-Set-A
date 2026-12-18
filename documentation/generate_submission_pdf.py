@@ -34,7 +34,7 @@ def footer(canvas, doc):
     canvas.line(18 * mm, 14 * mm, 192 * mm, 14 * mm)
     canvas.setFillColor(colors.HexColor("#5b6573"))
     canvas.setFont("Helvetica", 8)
-    canvas.drawString(18 * mm, 9 * mm, "MSE-2 ESE Set A | Kubernetes Deployment & Monitoring | Sudeeksha Singh")
+    canvas.drawString(18 * mm, 9 * mm, "ESE Set A | Kubernetes Deployment & Monitoring | Sudeeksha Singh")
     canvas.drawRightString(192 * mm, 9 * mm, f"Page {doc.page}")
     canvas.restoreState()
 
@@ -68,7 +68,7 @@ def info_table(rows):
 
 story = [
     Spacer(1, 10 * mm),
-    Paragraph("MSE-2 ESE — Set A", styles["TitleBlue"]),
+    Paragraph("ESE — Set A", styles["TitleBlue"]),
     Paragraph("Software Engineering and DevOps (AI316B)", ParagraphStyle(name="Subtitle", parent=styles["Heading2"], alignment=TA_CENTER, textColor=colors.HexColor("#455a64"), spaceAfter=6)),
     Paragraph("Deployment and Monitoring of an Online Bookstore", ParagraphStyle(name="DocTitle", parent=styles["Heading1"], alignment=TA_CENTER, fontSize=17, leading=22, textColor=colors.HexColor("#17202a"), spaceAfter=16)),
     Paragraph("1. Student Information", styles["Section"]),
@@ -160,6 +160,6 @@ story = [
     Paragraph("GitHub: github.com/Sudeekshasingh-git | Docker Hub: hub.docker.com/u/sudeekshasingh", styles["Small"]),
 ]
 
-doc = SimpleDocTemplate(str(OUTPUT), pagesize=A4, rightMargin=18 * mm, leftMargin=18 * mm, topMargin=17 * mm, bottomMargin=20 * mm, title="MSE-2 ESE Set A Submission - Sudeeksha Singh", author="Sudeeksha Singh")
+doc = SimpleDocTemplate(str(OUTPUT), pagesize=A4, rightMargin=18 * mm, leftMargin=18 * mm, topMargin=17 * mm, bottomMargin=20 * mm, title="ESE Set A Submission - Sudeeksha Singh", author="Sudeeksha Singh")
 doc.build(story, onFirstPage=footer, onLaterPages=footer)
 print(OUTPUT)

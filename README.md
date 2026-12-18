@@ -1,6 +1,6 @@
 # Online Bookstore — Kubernetes Deployment, Monitoring & Alerting
 
-**MSE-2 ESE — Set A — Software Engineering and DevOps (AI316B)**
+**ESE — Set A — Software Engineering and DevOps (AI316B)**
 
 ## Student Details
 
