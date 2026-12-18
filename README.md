@@ -107,6 +107,12 @@ Key configuration points:
 
 ### 2.4 Application Access
 
+**Live hosted URLs (public, backed by the running Kubernetes cluster):**
+
+- Frontend: https://hotel-evaluation-september-positions.trycloudflare.com
+- Backend health: https://bride-miami-adjustments-art.trycloudflare.com/health
+- Backend API (books): https://bride-miami-adjustments-art.trycloudflare.com/api/books
+
 Port-forward (works in any cluster):
 
 ```bash
@@ -125,11 +131,11 @@ Alternative exposure:
 ### 2.5 Verification
 
 ```bash
-curl http://localhost:3000/health
-curl http://localhost:3000/api/books
-curl -X POST http://localhost:3000/api/orders \
+curl https://bride-miami-adjustments-art.trycloudflare.com/health
+curl https://bride-miami-adjustments-art.trycloudflare.com/api/books
+curl -X POST https://bride-miami-adjustments-art.trycloudflare.com/api/orders \
   -H 'Content-Type: application/json' -d '{"bookIds":[1]}'
-curl http://localhost:8080/api/books
+curl https://hotel-evaluation-september-positions.trycloudflare.com/api/books
 ```
 
 Verified results (see `documentation/evidence/api-test-evidence.txt`):
@@ -155,9 +161,13 @@ kubectl port-forward -n monitoring svc/prometheus 9090:9090
 kubectl port-forward -n monitoring svc/grafana 3001:3000
 ```
 
-- Prometheus: http://localhost:9090 — targets: http://localhost:9090/targets
-- Grafana: http://localhost:3001 — login `admin` / `admin123` (anonymous Admin is also enabled for demo/evidence access)
-- Dashboard: **Online Bookstore Monitoring** — http://localhost:3001/d/online-bookstore-monitoring/online-bookstore-monitoring
+**Live hosted monitoring URLs (public, backed by the running Kubernetes cluster):**
+
+- Prometheus: https://prize-assuming-arrange-generous.trycloudflare.com — targets: https://prize-assuming-arrange-generous.trycloudflare.com/targets
+- Grafana: https://bars-whereas-disclaimers-movies.trycloudflare.com — login `admin` / `admin123` (anonymous Admin is also enabled for demo/evidence access)
+- Dashboard: **Online Bookstore Monitoring** — https://bars-whereas-disclaimers-movies.trycloudflare.com/d/online-bookstore-monitoring/online-bookstore-monitoring
+
+Local port-forward URLs (when running locally): Prometheus http://localhost:9090, Grafana http://localhost:3001.
 
 ### 3.2 Backend Metrics
 
@@ -268,6 +278,7 @@ Alert rule screenshot: `documentation/evidence/grafana-alert-rule.png`
 | Grafana dashboard | `documentation/evidence/grafana-dashboard.png` |
 | Grafana alert rule screenshot | `documentation/evidence/grafana-alert-rule.png` |
 | Grafana alert state API output (firing) | `documentation/evidence/grafana-alert-rule-state.txt` |
+| Live hosted URLs | `documentation/hosted-urls.txt` |
 
 ## 5. Cleanup
 
