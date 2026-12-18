@@ -109,9 +109,9 @@ Key configuration points:
 
 **Live hosted URLs (public, backed by the running Kubernetes cluster):**
 
-- Frontend: https://hotel-evaluation-september-positions.trycloudflare.com
-- Backend health: https://bride-miami-adjustments-art.trycloudflare.com/health
-- Backend API (books): https://bride-miami-adjustments-art.trycloudflare.com/api/books
+- Frontend: https://sudeeksha-ese-bookstore.onrender.com
+- Backend health: https://sudeeksha-ese-bookstore-api.onrender.com/health
+- Backend API (books): https://sudeeksha-ese-bookstore-api.onrender.com/api/books
 
 Port-forward (works in any cluster):
 
@@ -131,11 +131,11 @@ Alternative exposure:
 ### 2.5 Verification
 
 ```bash
-curl https://bride-miami-adjustments-art.trycloudflare.com/health
-curl https://bride-miami-adjustments-art.trycloudflare.com/api/books
-curl -X POST https://bride-miami-adjustments-art.trycloudflare.com/api/orders \
+curl https://sudeeksha-ese-bookstore-api.onrender.com/health
+curl https://sudeeksha-ese-bookstore-api.onrender.com/api/books
+curl -X POST https://sudeeksha-ese-bookstore-api.onrender.com/api/orders \
   -H 'Content-Type: application/json' -d '{"bookIds":[1]}'
-curl https://hotel-evaluation-september-positions.trycloudflare.com/api/books
+curl https://sudeeksha-ese-bookstore.onrender.com/api/books
 ```
 
 Verified results (see `documentation/evidence/api-test-evidence.txt`):
@@ -163,9 +163,9 @@ kubectl port-forward -n monitoring svc/grafana 3001:3000
 
 **Live hosted monitoring URLs (public, backed by the running Kubernetes cluster):**
 
-- Prometheus: https://prize-assuming-arrange-generous.trycloudflare.com — targets: https://prize-assuming-arrange-generous.trycloudflare.com/targets
-- Grafana: https://bars-whereas-disclaimers-movies.trycloudflare.com — login `admin` / `admin123` (anonymous Admin is also enabled for demo/evidence access)
-- Dashboard: **Online Bookstore Monitoring** — https://bars-whereas-disclaimers-movies.trycloudflare.com/d/online-bookstore-monitoring/online-bookstore-monitoring
+- Prometheus: https://sudeeksha-ese-prometheus.onrender.com — targets: https://sudeeksha-ese-prometheus.onrender.com/targets
+- Grafana: https://sudeeksha-ese-grafana.onrender.com — login `admin` / `admin123` (anonymous Admin is also enabled for demo/evidence access)
+- Dashboard: **Online Bookstore Monitoring** — https://sudeeksha-ese-grafana.onrender.com/d/online-bookstore-monitoring/online-bookstore-monitoring
 
 Local port-forward URLs (when running locally): Prometheus http://localhost:9090, Grafana http://localhost:3001.
 

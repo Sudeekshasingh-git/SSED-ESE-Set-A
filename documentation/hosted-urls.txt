@@ -1,16 +1,16 @@
 Live hosted URLs for the Online Bookstore ESE submission
-(public HTTPS endpoints backed by the running kind Kubernetes cluster via Cloudflare Tunnel)
+(public HTTPS endpoints via Render reverse proxy, backed by the running kind Kubernetes cluster)
 
-Frontend:            https://hotel-evaluation-september-positions.trycloudflare.com
-Backend health:      https://bride-miami-adjustments-art.trycloudflare.com/health
-Backend books API:   https://bride-miami-adjustments-art.trycloudflare.com/api/books
-Backend metrics:     https://bride-miami-adjustments-art.trycloudflare.com/metrics
+Frontend:            https://sudeeksha-ese-bookstore.onrender.com
+Backend health:      https://sudeeksha-ese-bookstore-api.onrender.com/health
+Backend books API:   https://sudeeksha-ese-bookstore-api.onrender.com/api/books
+Backend metrics:     https://sudeeksha-ese-bookstore-api.onrender.com/metrics
 
-Prometheus:          https://prize-assuming-arrange-generous.trycloudflare.com
-Prometheus targets:  https://prize-assuming-arrange-generous.trycloudflare.com/targets
+Prometheus:          https://sudeeksha-ese-prometheus.onrender.com
+Prometheus targets:  https://sudeeksha-ese-prometheus.onrender.com/targets
 
-Grafana:             https://bars-whereas-disclaimers-movies.trycloudflare.com
-Grafana dashboard:   https://bars-whereas-disclaimers-movies.trycloudflare.com/d/online-bookstore-monitoring/online-bookstore-monitoring
+Grafana:             https://sudeeksha-ese-grafana.onrender.com
+Grafana dashboard:   https://sudeeksha-ese-grafana.onrender.com/d/online-bookstore-monitoring/online-bookstore-monitoring
 Grafana login:       admin / admin123 (anonymous Admin is also enabled for demo access)
 
 Student:             Sudeeksha Singh (202401100300252), Section D, CSEAI
