@@ -109,9 +109,9 @@ Key configuration points:
 
 **Live hosted URLs (public, backed by the running Kubernetes cluster):**
 
-- Frontend: https://sudeeksha-ese-bookstore.onrender.com
-- Backend health: https://sudeeksha-ese-bookstore-api.onrender.com/health
-- Backend API (books): https://sudeeksha-ese-bookstore-api.onrender.com/api/books
+- Frontend: https://opinion-wondering-fonts-breath.trycloudflare.com
+- Backend health: https://asian-oasis-talked-producing.trycloudflare.com/health
+- Backend API (books): https://asian-oasis-talked-producing.trycloudflare.com/api/books
 
 Port-forward (works in any cluster):
 
@@ -131,11 +131,11 @@ Alternative exposure:
 ### 2.5 Verification
 
 ```bash
-curl https://sudeeksha-ese-bookstore-api.onrender.com/health
-curl https://sudeeksha-ese-bookstore-api.onrender.com/api/books
-curl -X POST https://sudeeksha-ese-bookstore-api.onrender.com/api/orders \
+curl https://asian-oasis-talked-producing.trycloudflare.com/health
+curl https://asian-oasis-talked-producing.trycloudflare.com/api/books
+curl -X POST https://asian-oasis-talked-producing.trycloudflare.com/api/orders \
   -H 'Content-Type: application/json' -d '{"bookIds":[1]}'
-curl https://sudeeksha-ese-bookstore.onrender.com/api/books
+curl https://opinion-wondering-fonts-breath.trycloudflare.com/api/books
 ```
 
 Verified results (see `documentation/evidence/api-test-evidence.txt`):
@@ -163,9 +163,9 @@ kubectl port-forward -n monitoring svc/grafana 3001:3000
 
 **Live hosted monitoring URLs (public, backed by the running Kubernetes cluster):**
 
-- Prometheus: https://sudeeksha-ese-prometheus.onrender.com — targets: https://sudeeksha-ese-prometheus.onrender.com/targets
-- Grafana: https://sudeeksha-ese-grafana.onrender.com — login `admin` / `admin123` (anonymous Admin is also enabled for demo/evidence access)
-- Dashboard: **Online Bookstore Monitoring** — https://sudeeksha-ese-grafana.onrender.com/d/online-bookstore-monitoring/online-bookstore-monitoring
+- Prometheus: https://col-passport-ist-myrtle.trycloudflare.com — targets: https://col-passport-ist-myrtle.trycloudflare.com/targets
+- Grafana: https://earnings-ali-stockholm-telephone.trycloudflare.com — login `admin` / `admin123` (anonymous Admin is also enabled for demo/evidence access)
+- Dashboard: **Online Bookstore Monitoring** — https://earnings-ali-stockholm-telephone.trycloudflare.com/d/online-bookstore-monitoring/online-bookstore-monitoring
 
 Local port-forward URLs (when running locally): Prometheus http://localhost:9090, Grafana http://localhost:3001.
 
